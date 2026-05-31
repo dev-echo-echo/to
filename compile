@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+gcc -g -Wall -Wextra lib/*.c -I include/ -o "$1"	
+
+
+
